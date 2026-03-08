@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔐 Auth System — Login & Registration
 
 A full-stack authentication system built with **React**, **Spring Boot**, **JWT**, and **MySQL**.
@@ -170,3 +171,6 @@ GitHub Actions pipeline (`.github/workflows/ci-cd.yml`) runs on push to `main`/`
 ## 📄 License
 
 MIT
+=======
+# Auth-System-using-React-Spring-Boot-JWT
+>>>>>>> 053d9f216d9d4faf2476e2e7eb4cad7941918bf2
